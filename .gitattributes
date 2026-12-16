@@ -1,0 +1,2 @@
+# Normaliza los fines de línea: el repositorio guarda LF aunque el archivo se edite en Windows (CRLF).
+* text=auto
